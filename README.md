@@ -10,7 +10,7 @@ The mark above is the light lockup, [`assets/project-construct-wordmark.svg`](as
 
 ## Cite, license, and contributing
 
-Teaching text, explanations, and figures are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The legal text is [LICENSE](LICENSE). HTML, CSS, JavaScript, and Python that run the site and the notebooks are [MIT](LICENSE-CODE). [license.html](license.html) says which part is which. A page can mix both. JupyterLite and Pyodide keep their own licenses.
+© 2026 Yiu Hong Ko. The notice covers his implementation, not classic construct definitions themselves. Teaching text, explanations, and figures are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The legal text is [LICENSE](LICENSE). HTML, CSS, JavaScript, and Python that run the site and the notebooks are [MIT](LICENSE-CODE). [license.html](license.html) says which part is which. A page can mix both. JupyterLite, Pyodide, and other third-party libraries keep their own licenses.
 
 To cite the library, use [cite.html](https://yiuhong.github.io/project-construct/cite.html) (APA 7, BibTeX, and a credit line). A machine-readable citation is [`CITATION.cff`](CITATION.cff) (Citation File Format 1.2.0). It names this library, Yiu Hong Ko, the ORCID iD, version 0.1.0, and https://yiuhong.github.io/project-construct/. The file records the teaching material as CC BY 4.0 and notes that source code is MIT.
 
