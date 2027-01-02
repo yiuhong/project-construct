@@ -9,13 +9,24 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="css/site.css">
+  <script>
+    (function () {
+      window.CONSTRUCT_INSTALL_PROMPT = window.CONSTRUCT_INSTALL_PROMPT || null;
+      window.addEventListener("beforeinstallprompt", function (event) {
+        event.preventDefault();
+        window.CONSTRUCT_INSTALL_PROMPT = event;
+      });
+    })();
+  </script>
 </head>
 <body class="library">
   <header class="topbar">
     <a class="wordmark-link" href="./">
       <img class="wordmark" src="assets/project-construct-wordmark.svg" alt="Project Construct" height="40">
     </a>
+    <button type="button" class="install-app" id="install-app" hidden>Install app</button>
   </header>
+  <p class="install-help" id="install-help" hidden></p>
   <div class="course-art" data-course-art aria-hidden="true">
     <img class="is-shown" data-course-art-id="getting-started" src="assets/course-art/getting-started.svg" alt="" width="400" height="284">
     <img data-course-art-id="python-basics" src="assets/course-art/python-basics.svg" alt="" width="400" height="284">
@@ -73,6 +84,7 @@
   </footer>
   <script src="js/library.js"></script>
   <script src="js/site-meta.js"></script>
+  <script src="js/install.js"></script>
   <script>
     (function () {
       var slot = document.querySelector("[data-materials]");
